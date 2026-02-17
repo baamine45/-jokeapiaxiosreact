@@ -1,38 +1,94 @@
+/* Conteneur principal de l'application */
 .App {
-  text-align: center;
+  min-height: 100vh; /* Hauteur minimale = 100% de la fenêtre */
+  /* Dégradé de couleur de gauche à droite (violet) */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white; /* Texte en blanc */
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
+/* Styles de l'en-tête */
 .App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  text-align: center; /* Centre le texte */
+  padding: 2rem 1rem; /* Espacement interne haut/bas 2rem, gauche/droite 1rem */
+}
+
+/* Titre principal */
+.App-header h1 {
+  margin: 0; /* Supprime les marges par défaut */
+  font-size: 2.5rem; /* Taille de police */
+  /* Ombre portée sur le texte pour effet 3D */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Sous-titre */
+.App-header p {
+  margin: 0.5rem 0 0; /* Marge uniquement en haut */
+  font-size: 1.1rem;
+  opacity: 0.9; /* Légèrement transparent */
+}
+
+/* Conteneur des boutons de navigation */
+.nav-buttons {
+  display: flex; /* Affichage en flexbox */
+  justify-content: center; /* Centre horizontalement */
+  gap: 1rem; /* Espace entre les boutons */
+  padding: 1rem;
+}
+
+/* Styles des boutons de navigation */
+.nav-button {
+  padding: 0.75rem 2rem; /* Espacement interne */
+  font-size: 1rem;
+  border: 2px solid white; /* Bordure blanche */
+  background: transparent; /* Fond transparent */
   color: white;
+  border-radius: 25px; /* Coins arrondis */
+  cursor: pointer; /* Curseur en forme de main */
+  /* Transition douce pour tous les changements de style */
+  transition: all 0.3s ease;
+  font-weight: bold; /* Texte en gras */
 }
 
-.App-link {
-  color: #61dafb;
+/* État hover (survol) du bouton */
+.nav-button:hover {
+  background: white; /* Fond devient blanc */
+  color: #667eea; /* Texte devient violet */
+  transform: translateY(-2px); /* Déplace le bouton vers le haut */
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* État actif du bouton */
+.nav-button.active {
+  background: white;
+  color: #667eea;
+}
+
+/* Conteneur du contenu principal */
+.App-main {
+  max-width: 800px; /* Largeur maximale */
+  margin: 0 auto; /* Centre horizontalement */
+  padding: 2rem 1rem;
+}
+
+/* Indicateur de chargement */
+.loader {
+  text-align: center;
+  font-size: 1.5rem;
+  padding: 2rem;
+}
+
+/* Message d'erreur */
+.error-message {
+  background: rgba(255, 0, 0, 0.2); /* Fond rouge transparent */
+  border: 2px solid #ff6b6b; /* Bordure rouge */
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Pied de page */
+.App-footer {
+  text-align: center;
+  padding: 2rem;
+  opacity: 0.8; /* Légèrement transparent */
 }

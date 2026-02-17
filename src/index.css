@@ -1,13 +1,36 @@
+/* 
+  Réinitialisation des styles par défaut du navigateur
+  * = sélecteur universel (tous les éléments)
+*/
+* {
+  margin: 0; /* Supprime toutes les marges */
+  padding: 0; /* Supprime tous les paddings */
+  box-sizing: border-box; /* Inclut padding et border dans la largeur/hauteur */
+}
+
+/* Styles globaux du body */
 body {
-  margin: 0;
+  /* 
+    Liste de polices (fallback) :
+    - Essaie d'abord -apple-system (police système macOS)
+    - Puis BlinkMacSystemFont (police système Chrome)
+    - Puis 'Segoe UI' (Windows), etc.
+    - Si aucune n'est disponible, utilise sans-serif
+  */
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
+  
+  /* Améliore le rendu des polices sur WebKit (Chrome, Safari) */
   -webkit-font-smoothing: antialiased;
+  
+  /* Améliore le rendu des polices sur Firefox (macOS) */
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Styles pour les éléments de code */
 code {
+  /* Police monospace pour le code */
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }

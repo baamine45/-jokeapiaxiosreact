@@ -1,17 +1,30 @@
+// Importation de React
 import React from 'react';
-import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
-import reportWebVitals from './reportWebVitals';
 
+// Importation de ReactDOM pour le rendu dans le DOM
+import ReactDOM from 'react-dom/client';
+
+// Importation des styles globaux
+import './index.css';
+
+// Importation du composant principal
+import App from './App';
+
+/**
+ * Création de la racine de l'application React
+ * getElementById('root') cible la div#root dans index.html
+ */
 const root = ReactDOM.createRoot(document.getElementById('root'));
+
+/**
+ * Rendu de l'application dans la racine
+ * StrictMode est un wrapper qui :
+ * - Détecte les problèmes potentiels
+ * - Active des avertissements supplémentaires en développement
+ * - Double l'exécution de certaines fonctions pour détecter les effets de bord
+ */
 root.render(
   <React.StrictMode>
     <App />
   </React.StrictMode>
 );
-
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();

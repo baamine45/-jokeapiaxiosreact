@@ -1,0 +1,116 @@
+/* Conteneur de la carte de blague */
+.joke-card {
+  background: white; /* Fond blanc */
+  color: #333; /* Texte gris foncé */
+  border-radius: 20px; /* Coins très arrondis */
+  padding: 2rem; /* Espacement interne */
+  /* Ombre portée pour effet de profondeur */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  /* Animation d'apparition en fondu */
+  animation: slideIn 0.5s ease;
+}
+
+/* Définition de l'animation slideIn */
+@keyframes slideIn {
+  from {
+    opacity: 0; /* Commence invisible */
+    transform: translateY(20px); /* Commence 20px plus bas */
+  }
+  to {
+    opacity: 1; /* Devient visible */
+    transform: translateY(0); /* Revient à sa position normale */
+  }
+}
+
+/* En-tête de la carte */
+.joke-header {
+  display: flex; /* Flexbox */
+  justify-content: space-between; /* Espace entre les éléments */
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  opacity: 0.7; /* Légèrement transparent */
+}
+
+/* Badge du type de blague */
+.joke-type {
+  background: #667eea;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 15px; /* Forme de pilule */
+  font-weight: bold;
+}
+
+/* Conteneur du contenu de la blague */
+.joke-content {
+  min-height: 200px; /* Hauteur minimale pour éviter les sauts */
+  display: flex;
+  flex-direction: column; /* Empile verticalement */
+  justify-content: center; /* Centre verticalement */
+  align-items: center; /* Centre horizontalement */
+  text-align: center;
+}
+
+/* Setup (question) de la blague */
+.joke-setup {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6; /* Espacement entre les lignes */
+}
+
+/* Punchline (réponse) de la blague */
+.joke-punchline {
+  font-size: 1.3rem;
+  color: #667eea;
+  font-weight: bold;
+  animation: fadeIn 0.5s ease; /* Animation d'apparition */
+}
+
+/* Animation de fondu pour la punchline */
+@keyframes fadeIn {
+  from { opacity: 0; } /* Invisible au début */
+  to { opacity: 1; } /* Visible à la fin */
+}
+
+/* Bouton pour révéler la réponse */
+.reveal-button {
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  background: #667eea;
+  color: white;
+  border: none; /* Pas de bordure */
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+}
+
+/* État hover du bouton de révélation */
+.reveal-button:hover {
+  background: #764ba2; /* Change de couleur */
+  transform: scale(1.05); /* Agrandit légèrement */
+}
+
+/* Conteneur des actions */
+.joke-actions {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+/* Bouton pour une nouvelle blague */
+.new-joke-button {
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  background: #764ba2;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+}
+
+/* État hover du bouton nouvelle blague */
+.new-joke-button:hover {
+  background: #667eea;
+  transform: scale(1.05); /* Effet de zoom au survol */
+}

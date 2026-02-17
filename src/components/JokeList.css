@@ -1,0 +1,77 @@
+/* Conteneur de la liste de blagues */
+.joke-list {
+  background: white;
+  color: #333;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Titre de la liste */
+.joke-list h2 {
+  text-align: center;
+  color: #667eea;
+  margin-bottom: 2rem;
+}
+
+/* Chaque élément de blague dans la liste */
+.joke-item {
+  background: #f8f9fa; /* Gris très clair */
+  padding: 1.5rem;
+  border-radius: 15px;
+  margin-bottom: 1rem;
+  border-left: 4px solid #667eea; /* Barre colorée à gauche */
+  transition: all 0.3s ease; /* Transition douce pour les animations */
+}
+
+/* Effet au survol d'une blague */
+.joke-item:hover {
+  transform: translateX(5px); /* Déplace vers la droite */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Ajoute une ombre */
+}
+
+/* En-tête de chaque blague */
+.joke-item-header {
+  display: flex;
+  gap: 1rem; /* Espace entre les éléments */
+  margin-bottom: 1rem;
+  align-items: center; /* Aligne verticalement au centre */
+}
+
+/* Numéro de la blague (cercle) */
+.joke-number {
+  background: #667eea;
+  color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%; /* Forme circulaire (50% = cercle) */
+  display: flex;
+  align-items: center; /* Centre verticalement */
+  justify-content: center; /* Centre horizontalement */
+  font-weight: bold;
+}
+
+/* Badge du type de blague */
+.joke-type-badge {
+  background: #e9ecef;
+  padding: 0.25rem 0.75rem;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #667eea;
+}
+
+/* Setup (question) de la blague dans la liste */
+.joke-item-setup {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+/* Punchline (réponse) de la blague dans la liste */
+.joke-item-punchline {
+  font-size: 1rem;
+  color: #667eea;
+  font-style: italic; /* Texte en italique */
+}
